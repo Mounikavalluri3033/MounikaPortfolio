@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mounika Valluri | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">Mounika<span>.</span></h2>
+
+        <button id="menuBtn" class="menu-btn">☰</button>
+
+        <ul id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hi, I'm <span>Mounika Valluri</span></h1>
+
+        <h2>Cloud & DevOps Enthusiast</h2>
+
+        <p>
+            Passionate about AWS, Cloud Computing, DevOps,
+            Automation and building scalable applications.
+            I love transforming ideas into real-world solutions.
+        </p>
+
+        <div class="buttons">
+            <a href="#projects" class="btn">Explore Projects</a>
+            <a href="#contact" class="btn outline">Contact Me</a>
+        </div>
+    </div>
+
+    <div class="profile">
+        <img src="images/mounika.jpg"
+             alt="Mounika Valluri"
+             onerror="this.style.display='none';document.getElementById('photoFallback').style.display='grid';">
+
+        <div id="photoFallback" class="photo-fallback">
+            👩‍💻
+            <small>Add your photo as images/mounika.jpg</small>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about">
+        <p>
+            I am Mounika Valluri, a Computer Science and Engineering
+            graduate from Vishnu Institute of Technology with a
+            CGPA of 9.02/10.
+        </p>
+
+        <p>
+            I have experience in AWS, DevOps, Linux, Git, GitHub
+            and Jenkins. I am interested in cloud infrastructure,
+            CI/CD automation and software deployment.
+        </p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section dark" id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>☁️ AWS Cloud</h3>
+            <p>EC2, S3, IAM, Lambda, API Gateway, CloudWatch</p>
+        </div>
+
+        <div class="card">
+            <h3>⚙️ DevOps</h3>
+            <p>Git, GitHub, Jenkins, Docker, CI/CD</p>
+        </div>
+
+        <div class="card">
+            <h3>💻 Programming</h3>
+            <p>Java, Python</p>
+        </div>
+
+        <div class="card">
+            <h3>🐧 Linux</h3>
+            <p>Linux, Bash, Shell Scripting</p>
+        </div>
+
+        <div class="card">
+            <h3>🛠️ Tools</h3>
+            <p>VS Code, Power BI</p>
+        </div>
+
+        <div class="card">
+            <h3>🔗 Concepts</h3>
+            <p>REST APIs, Cloud Computing, CI/CD</p>
+        </div>
+    </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="section" id="experience">
+    <h2 class="section-title">Work Experience</h2>
+
+    <div class="experience-card">
+        <h3>DevOps Intern</h3>
+        <h4>Yubhian Technologies LLP</h4>
+        <p class="date">November 2024 – August 2025</p>
+
+        <ul>
+            <li>Reduced workflow processing time by 20%.</li>
+            <li>Improved CI/CD deployment productivity by 15%.</li>
+            <li>Collaborated on 15+ analytics reports.</li>
+        </ul>
+    </div>
+
+    <div class="experience-card">
+        <h3>AWS Workshop Host</h3>
+        <h4>Vishnu Institute of Technology</h4>
+        <p class="date">August 2025</p>
+
+        <ul>
+            <li>Conducted hands-on AWS workshops.</li>
+            <li>Introduced EC2, S3 and IAM services.</li>
+            <li>Guided students through cloud projects.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section dark" id="projects">
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="cards">
+
+        <div class="card project">
+            <div class="project-icon">🎬</div>
+            <h3>Netflix Web Application Deployment</h3>
+            <p>
+                Deployed a Netflix clone using AWS EC2,
+                Jenkins, GitHub, Maven and Tomcat.
+            </p>
+            <span>AWS | Jenkins | GitHub | Maven</span>
+        </div>
+
+        <div class="card project">
+            <div class="project-icon">🔐</div>
+            <h3>Secure Video Content Analysis</h3>
+            <p>
+                Developed a privacy-preserving video
+                similarity analysis framework using
+                homomorphic encryption.
+            </p>
+            <span>Python | ResNet-18 | CKKS | OpenCV</span>
+        </div>
+
+        <div class="card project">
+            <div class="project-icon">☁️</div>
+            <h3>Serverless API Using AWS</h3>
+            <p>
+                Designed a serverless API using Lambda
+                and API Gateway with IAM security.
+            </p>
+            <span>Lambda | API Gateway | IAM</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="section" id="education">
+    <h2 class="section-title">Education</h2>
+
+    <div class="experience-card">
+        <h3>Vishnu Institute of Technology</h3>
+        <p>Bachelor of Computer Science and Engineering</p>
+        <p>CGPA: 9.02/10</p>
+        <p class="date">November 2022 – August 2026</p>
+    </div>
+
+    <div class="experience-card">
+        <h3>Mandapeta Public School and Junior College</h3>
+        <p>Intermediate – 93.8%</p>
+        <p class="date">June 2020 – August 2022</p>
+    </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="section dark">
+    <h2 class="section-title">Certifications</h2>
+
+    <div class="cards">
+        <div class="card">🏅 AWS Certified Cloud Practitioner</div>
+        <div class="card">🚀 DevOps Engineering – GeeksforGeeks</div>
+        <div class="card">☁️ Cloud Computing and Distributed Systems</div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+    <h2 class="section-title">Let's Connect!</h2>
+
+    <p>Let's discuss Cloud, DevOps and exciting opportunities.</p>
+
+    <div class="contact-info">
+        <p>📧 mounikavalluri2004@gmail.com</p>
+        <p>📱 +91 9160630333</p>
+        <p>💼 LinkedIn: Mounika-Valluri</p>
+        <p>💻 GitHub: Mounikavalluri3033</p>
+    </div>
+
+    <a href="mailto:mounikavalluri2004@gmail.com" class="btn">
+        Send Email
+    </a>
+</section>
+
+<footer>
+    <p>Designed with ❤️ by Mounika Valluri</p>
+    <p>© 2026 Mounika Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
