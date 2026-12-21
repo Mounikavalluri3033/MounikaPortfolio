@@ -34,7 +34,7 @@ pipeline {
 
         stage('Verify') {
             steps {
-                sh 'curl -I http://localhost'
+                sh 'curl -I http://localhost:8085'
             }
         }
     }
