@@ -141,7 +141,7 @@ header {
     background: linear-gradient(135deg, #a78bfa, #67e8f9);
     box-shadow: 0 0 50px #9333ea55;
     flex-shrink: 0;
-    transform: translateX(-40px);
+    transform: translateX(-80px);
 }
 
 .profile img {
