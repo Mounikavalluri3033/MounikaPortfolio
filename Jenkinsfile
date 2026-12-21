@@ -26,7 +26,7 @@ pipeline {
                 sh '''
                     docker run -d \
                     --name mounika-portfolio \
-                    -p 80:80 \
+                    -p 8085:80 \
                     mounika-portfolio:latest
                 '''
             }
