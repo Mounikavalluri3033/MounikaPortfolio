@@ -1,3 +1,4 @@
+
 pipeline {
     agent any
 
@@ -31,7 +32,49 @@ pipeline {
                 '''
             }
         }
+    }
 
-    
+    post {
+        success {
+            emailext(
+                to: 'vallurimounika362@gmail.com',
+                subject: "SUCCESS: ${env.JOB_NAME} - Build #${env.BUILD_NUMBER}",
+                body: """
+Hello,
+
+Your Mounika Portfolio CI/CD pipeline completed successfully.
+
+Job: ${env.JOB_NAME}
+Build Number: ${env.BUILD_NUMBER}
+Build Status: SUCCESS
+
+Website: http://YOUR-EC2-PUBLIC-IP:8085
+
+Regards,
+Jenkins
+"""
+            )
+        }
+
+        failure {
+            emailext(
+                to: 'vallurimounika362@gmail.com',
+                subject: "FAILED: ${env.JOB_NAME} - Build #${env.BUILD_NUMBER}",
+                body: """
+Hello,
+
+Your Mounika Portfolio CI/CD pipeline failed.
+
+Job: ${env.JOB_NAME}
+Build Number: ${env.BUILD_NUMBER}
+Build Status: FAILURE
+
+Please check the Jenkins Console Output for details.
+
+Regards,
+Jenkins
+"""
+            )
+        }
     }
 }
